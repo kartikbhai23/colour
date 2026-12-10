@@ -123,6 +123,7 @@ from .itur_bt_2100 import (
     ootf_inverse_BT2100_HLG,
     ootf_inverse_BT2100_PQ,
 )
+from .itur_bt_2390 import eetf_BT2390
 from .leica_l_log import log_decoding_LLog, log_encoding_LLog
 from .linear import linear_function
 from .log import (
@@ -306,6 +307,7 @@ __all__ += [
     "BT2100_HLG_OOTF_METHODS",
     "eotf_BT2100_HLG",
     "eotf_BT2100_PQ",
+    "eetf_BT2390",
     "eotf_inverse_BT2100_HLG",
     "eotf_inverse_BT2100_PQ",
     "oetf_BT2100_HLG",
